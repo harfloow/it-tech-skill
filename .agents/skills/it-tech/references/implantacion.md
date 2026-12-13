@@ -3,9 +3,9 @@
 1. Identifica fase, alcance, responsables, dependencias, ventana y aprobación efectiva del cambio. Separa documento de planificación de ejecución. Antes de declarar listo, pide evidencias de versión, acceso, capacidad, configuración respaldada y reversión pertinente al cambio.
 2. Define por fase entrada, resultado esperado, evidencia, criterio de parada y responsable. Separa esfuerzo, transferencia e interrupción. Un prerrequisito pendiente queda con propietario y prueba de salida; no se da por hecho al avanzar.
 3. Distingue instalado, arrancado, servicio comprobado, protegido y restaurado. El inventario previo o los resultados de laboratorio no certifican la red, energía o dependencias finales del emplazamiento. Si falta una verificación esencial, declara aceptación parcial o no GO con motivo concreto.
-4. Entrega estado ejecutivo, decisiones, riesgos, resultados, pendientes, reversión y siguiente hito. Pide autorización explícita para cambios de producción; esta skill no la concede ni sustituye los procedimientos locales. Sin datos reales, usa ejemplos sintéticos.
+4. Entrega estado ejecutivo, decisiones, riesgos, resultados, pendientes, reversión y siguiente hito. Documenta la aprobación requerida para el operador; esta skill no ejecuta cambios de infraestructura ni sustituye los procedimientos locales. Sin datos reales, usa ejemplos sintéticos.
 
-Para migraciones por fases, trabajos asíncronos o entrega a otro equipo, consulta [Control de fase y entrega](control-de-fase.md). Si no puedes abrir la referencia, conserva las compuertas esenciales: identidad y estado exactos antes del cambio, prueba del estado activo después, y pausa cuando cambie el alcance autorizado. No extiendas una aceptación parcial al proyecto completo.
+Para migraciones por fases, cambios sobre varios destinos (lote indivisible o trabajos independientes), trabajos asíncronos o entrega a otro equipo, consulta [Control de fase y entrega](control-de-fase.md). Si no puedes abrir la referencia, conserva las compuertas esenciales: identidad y estado exactos antes del cambio, prueba del estado activo después, y pausa cuando cambie el alcance autorizado. No extiendas una aceptación parcial al proyecto completo.
 
 
 ## Acceso a fuentes del fabricante

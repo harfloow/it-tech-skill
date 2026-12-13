@@ -1,11 +1,11 @@
-# IT Tech 2.0
+# IT Tech 2.0 (candidata)
 
-Skill en español para ingenieros de virtualización, backup y almacenamiento. Organiza el diagnóstico, la preventa y la implantación a partir del entregable que pide el técnico. No ejecuta cambios por sí sola ni concede permisos para operar sistemas.
+Skill en español para ingenieros de virtualización, backup y almacenamiento. Organiza el diagnóstico, la preventa y la implantación a partir del entregable que pide el técnico. La skill actúa en solo lectura: no cambia infraestructura ni concede permisos para operarla.
 
 | Ruta | Cuándo usarla |
 | --- | --- |
 | Diagnóstico | Investigar síntomas, contrastar evidencia o redactar un escalado. |
-| Preventa | Comparar, dimensionar o validar una arquitectura. |
+| Preventa | Comparar, dimensionar o validar una arquitectura; dictaminar el soporte de una combinación sin incidencia. |
 | Implantación | Planificar un cambio, verificar un hito o preparar una entrega. |
 
 Una consulta conceptual sin intervención no debería abrir las guías de IT Tech.

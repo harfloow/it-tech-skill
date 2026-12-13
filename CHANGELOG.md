@@ -1,6 +1,12 @@
 # Cambios
 
-## 2.0.0 (candidata)
+## 2.0.0-rc.2
+
+- Límite uniforme de solo lectura y autorización reservada al operador.
+- Compatibilidad sin incidencia en Preventa; diferenciados soporte condicionado, vigencia y recomendación.
+- Evidencia de recuperación por servicio y nuevas regresiones reproducibles.
+
+## 2.0.0 (primera candidata)
 
 - Rutas de diagnóstico, preventa e implantación con selector por entregable y control negativo de formación.
 - Diagnóstico: no convertir porcentajes orientativos en umbrales de actuación sin respaldo aplicable.
