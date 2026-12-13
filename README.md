@@ -1,6 +1,6 @@
-# IT Tech 2.0 (candidata)
+# IT Tech 2.0.0
 
-Skill en español para ingenieros de virtualización, backup y almacenamiento. Organiza el diagnóstico, la preventa y la implantación a partir del entregable que pide el técnico. La skill actúa en solo lectura: no cambia infraestructura ni concede permisos para operarla.
+Skill en español para ingenieros de virtualización, backup y almacenamiento. Organiza el diagnóstico, la preventa y la implantación a partir del entregable que pide el técnico. La skill actúa en solo lectura: no cambia infraestructura ni concede permisos para operarla. Esta versión no incluye un ejecutor, conexiones a dispositivos ni permisos de escritura.
 
 | Ruta | Cuándo usarla |
 | --- | --- |

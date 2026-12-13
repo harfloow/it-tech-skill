@@ -1,6 +1,8 @@
 # Cambios
 
-## 2.0.0-rc.2
+## 2.0.0
+
+Primera versión estable como copiloto de solo lectura. Validada con casos ficticios en Codex y Work en Windows; no incluye un ejecutor ni acredita pruebas en infraestructura.
 
 - Límite uniforme de solo lectura y autorización reservada al operador.
 - Compatibilidad sin incidencia en Preventa; diferenciados soporte condicionado, vigencia y recomendación.
