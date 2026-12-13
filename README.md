@@ -1,0 +1,19 @@
+# IT Tech 2.0
+
+Skill en español para ingenieros de virtualización, backup y almacenamiento. Organiza el diagnóstico, la preventa y la implantación a partir del entregable que pide el técnico. No ejecuta cambios por sí sola ni concede permisos para operar sistemas.
+
+| Ruta | Cuándo usarla |
+| --- | --- |
+| Diagnóstico | Investigar síntomas, contrastar evidencia o redactar un escalado. |
+| Preventa | Comparar, dimensionar o validar una arquitectura. |
+| Implantación | Planificar un cambio, verificar un hito o preparar una entrega. |
+
+Una consulta conceptual sin intervención no debería abrir las guías de IT Tech.
+
+## Instalación local
+
+1. Revisa los archivos. Con la carpeta [it-tech](.agents/skills/it-tech) bajo `.agents/skills/` de tu proyecto, conserva su estructura relativa. Si clonas este repositorio para probarlo, abre su raíz como carpeta principal.
+2. En Codex, conserva el [AGENTS.md](AGENTS.md) del ejemplo o incorpora su selector al tuyo sin sustituir políticas de seguridad. En Work, abre la carpeta local y pega el texto de [configuración de Work](docs/instrucciones-work.md) en las instrucciones de su proyecto. La activación en Work no se debe dar por hecha si falta ese paso.
+3. Ejecuta los [casos de prueba](tests/pruebas.md) en chats nuevos y con datos ficticios. Comprueba en la actividad qué archivos se leyeron; una respuesta convincente por sí sola no acredita la activación.
+
+Probada una configuración local de Work y Codex de escritorio en Windows con casos ficticios. No se garantiza el mismo comportamiento en otras configuraciones, modelos o superficies. La instalación no concede acceso a documentación restringida ni autoriza compartir datos. Cuando afecte a la decisión, verifica la documentación oficial para las versiones exactas y marca lo que quede pendiente.

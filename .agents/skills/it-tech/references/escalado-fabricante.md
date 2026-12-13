@@ -1,0 +1,5 @@
+# Escalado a fabricante
+
+Prioriza una pregunta comprobable y el impacto real. En el borrador incluye: producto, modelo/build y topología implicada solo si constan; síntomas y cronología con zona; reproducibilidad y control sano; pruebas con resultado observado, cambios efectuados y mitigaciones; estado de servicio, datos, protección y causa por separado; pregunta concreta a soporte (p. ej., confirmar aplicabilidad a esa combinación y datos mínimos requeridos). Indica qué falta y dónde conseguirlo. Prioridad de soporte propuesta según impacto, no etiqueta automáticamente alta ni la confundas con severidad contratada.
+
+Adjunta únicamente evidencias autorizadas, acotadas y saneadas. Redacta secretos, nombres y direcciones internas no necesarios. Identificadores que solo exige un portal autorizado se quedan fuera del borrador compartible. Señala si una KB solo se conoce por título o requiere login; no la presentes leída. Un escalado preparado no equivale a ticket abierto; no contactes ni subas datos sin autorización.

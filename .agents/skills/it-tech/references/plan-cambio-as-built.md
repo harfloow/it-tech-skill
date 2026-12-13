@@ -1,0 +1,7 @@
+# Plan de cambio y as-built
+
+MOP: objetivo, alcance exacto y fuera de alcance, estado inicial/objetivo, dependencias, responsables y autorización/ventana, impacto y notificaciones. Cada paso operativo indica propietario, entrada esperada, evidencia resultante y punto de decisión cuando proceda. Antes del primer cambio guarda evidencia, configuración y protección recuperable. Identifica el último punto reversible, disparador, responsable, plazo y validación del rollback. Si no es viable revertir, no lo prometas: documenta recuperación alternativa y reevalúa el GO. No inventes ventanas, responsables ni pruebas. Separa postchecks de componente, aplicación/datos y protección/restore; un pendiente esencial impide el cierre total.
+
+As-built: inventario y configuración realmente observados a la fecha, versiones, dependencias, desviaciones frente al diseño, evidencias y deuda con responsable y criterio de salida. Distingue previsto, ejecutado, validado y no validado. No copies credenciales, logs crudos o información de otro cliente.
+
+Continuidad: guarda por entregable objetivo, referencia/versiones, decisiones, alcance aprobado, evidencias, pendientes y próxima compuerta. Si hay un encargo distinto en medio, no lo mezcles; al volver, conserva hechos y restricciones del anterior que sigan vigentes. No heredes límites de longitud ni autorización de otro entregable. Si hay una discrepancia decisiva, declara la diferencia y pregunta solo lo indispensable antes del punto de no retorno.
