@@ -1,5 +1,10 @@
 # Cambios
 
+## 2.0.1
+
+- Aclarada la instalación de Work local y separadas las instrucciones opcionales de Work en la nube.
+- Sin cambios en la skill, sus referencias ni el flujo de Claude.
+
 ## 2.0.0
 
 Primera versión estable como copiloto de solo lectura. Validada con casos ficticios en Codex y Work en Windows; no incluye un ejecutor ni acredita pruebas en infraestructura.
