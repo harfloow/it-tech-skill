@@ -4,7 +4,7 @@
 - Distingue quien planifica, quien autoriza, quien ejecuta y quien acepta. La aprobación cubre entorno, equipo, acción, ventana y exclusiones; si cambia uno, no heredes el permiso.
 - El plan exige que el operador, antes de la primera escritura, verifique identidad inequívoca del equipo y su estado observado frente a la base aprobada. Identidad ambigua, cambios ajenos, baseline inesperada o precheck fallido: para. Si el encargo autorizó un lote con condición de parar todo, no sigas sobre los equipos sanos por tu cuenta.
 - Espera evidencia de finalización entre pasos dependientes. Que la herramienta acepte una orden, que un controlador muestre el trabajo completado o que un monitor deje de emitir no prueban que el estado objetivo esté activo. Comprueba el estado efectivo con una lectura posterior e identifica lo no observado.
-- Esta skill no aplica mantenimientos, layouts, reinicios ni reversión; el operador los realiza fuera de esta skill bajo la aprobación y procedimientos que correspondan. Una reversión no verificada se anota como riesgo; si una acción es irreversible no inventes una salida.
+- Control de fase no autoriza escrituras. Para una acción permitida y ordenada explícitamente, aplica también [Operación supervisada](operacion-supervisada.md). El resto queda para el operador bajo el procedimiento aplicable. Una reversión no verificada se anota como riesgo; si una acción es irreversible no inventes una salida.
 
 ## Matriz de aceptación
 Para cada fase: requisito, estado, prueba y criterio, alcance y momento de la observación, responsable, pendiente y condición de parada/reanudación. Usa estados como no iniciado, bloqueado, parcial y aceptado; evita extender el PASS local al proyecto entero.
