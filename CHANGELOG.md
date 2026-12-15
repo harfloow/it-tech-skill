@@ -1,5 +1,11 @@
 # Cambios
 
+## 2.1.0-rc.1
+
+- Nueva ruta optativa de operación supervisada desde el chat, sin ejecutor adicional.
+- Solo lectura por defecto; no cambia las políticas de los proyectos ni concede permisos.
+- Añadidas pruebas reproducibles para solicitud explícita, alcance ambiguo, acceso y verificación. Pendiente la validación práctica antes de la versión estable.
+
 ## 2.0.1
 
 - Aclarada la instalación de Work local y separadas las instrucciones opcionales de Work en la nube.
