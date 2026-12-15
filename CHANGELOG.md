@@ -1,10 +1,22 @@
 # Cambios
 
+## 2.1.0
+
+- La instalación de SSH comprueba los hashes de Paramiko y de sus dependencias transitivas.
+- IT Tech comprueba el entorno al primer uso que lo necesite y avisa si falta.
+- Añadida validación previa de shells reducidas, a partir de un ensayo reversible en ESXi.
+
 ## 2.1.0-rc.1
 
 - Nueva ruta optativa de operación supervisada desde el chat, sin ejecutor adicional.
 - Solo lectura por defecto; no cambia las políticas de los proyectos ni concede permisos.
-- Añadidas pruebas reproducibles para solicitud explícita, alcance ambiguo, acceso y verificación. Pendiente la validación práctica antes de la versión estable.
+- Añadidas pruebas reproducibles para solicitud explícita, alcance ambiguo, acceso y verificación. La validación de esa candidata se completó antes de publicar 2.1.0.
+
+- Documentada la autenticación SSH por contraseña en memoria como opción autorizada; Paramiko no es una dependencia obligatoria.
+
+- Incluida una preparación local reutilizable para el acceso por contraseña. La skill comprueba el entorno sin red antes de conectar o canjear enlaces y avisa si falta algo, sin instalarlo por sí sola.
+
+- Añadidas comprobaciones de compatibilidad de la shell remota antes de escribir, con un caso de ESXi BusyBox y verificación de reversión en laboratorio.
 
 ## 2.0.1
 
