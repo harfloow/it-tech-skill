@@ -1,4 +1,4 @@
-# IT Tech 2.1.0
+# IT Tech 2.1.1
 
 Skill en español para ingenieros de virtualización, backup y almacenamiento. Organiza el diagnóstico, la preventa y la implantación a partir del entregable que pide el técnico. La lectura sigue siendo el comportamiento por defecto. IT Tech 2.1.0 añade [operación supervisada](.agents/skills/it-tech/references/operacion-supervisada.md) para cambios administrativos acotados que el técnico ordene explícitamente. Usa herramientas autorizadas del propio chat; no instala un ejecutor ni concede acceso o permisos. Si la plataforma o el proyecto es de solo lectura, prepara la intervención sin ejecutarla.
 

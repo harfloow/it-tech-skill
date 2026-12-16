@@ -1,5 +1,11 @@
 # Cambios
 
+## 2.1.1
+
+- El instalador compara las versiones instaladas con todas las entradas aplicables del lock. Mantiene la comprobación de importación de Paramiko y de compatibilidad de pip.
+- Un entorno incompleto o divergente no se declara listo ni se modifica automáticamente; la instalación limpia conserva la verificación de hashes de las descargas.
+- Instalación limpia y regresión de la comprobación verificadas en Windows y Linux, sin abrir conexiones SSH.
+
 ## 2.1.0
 
 - La instalación de SSH comprueba los hashes de Paramiko y de sus dependencias transitivas.
